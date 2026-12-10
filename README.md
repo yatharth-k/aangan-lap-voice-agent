@@ -5,23 +5,21 @@ A system prompt for an outbound AI voice agent that calls existing Aangan Capita
 - **Platform:** Bolna (cascaded engine: Deepgram nova-3 for speech-to-text, GPT model for the LLM, ElevenLabs Turbo v2.5 for voice)
 - **Agent persona:** Arjun, male
 - **Languages:** Hindi (default) and English, with natural Hinglish switching
-- **Recordings and transcripts (Drive):** `https://drive.google.com/drive/folders/135VatkPMuKFCBe3Z8fJ3KZyBIC5c0Q6k?usp=sharing`
+- **Recordings and transcripts (Drive):** `https://drive.google.com/drive/folders/135VatkPMuKFCBe3Z8fJ3KZyBIC5c0Q6k?usp=drive_link`
 
-## Repository layout
+## Repository layout (flat, no sub-folders)
 
 ```
-README.md                     this file
-NOTE.md                       short note: situations planned for + what changed after testing
-prompts/
-  system_prompt_v1.txt        first full draft
-  system_prompt_v2_male.txt   persona switched to male, Hindi verb forms fixed
-  system_prompt_v3.txt        intro merged into welcome message (lower start latency)
-  system_prompt_v4.txt        strict language rule (English calls no longer drift into Hindi)
-  system_prompt_final.txt     the version used for the final test calls (copy of the latest)
-calls/
-  01_happy_path_english.txt   transcripts, one file per test call
-  ...
+README.md                      this file (also serves as the short note: situations planned for + what changed after testing)
+system_prompt_v1.txt           first full draft
+system_prompt_v2_male.txt      persona switched to male, Hindi verb forms fixed
+system_prompt_v3.txt           intro merged into welcome message (lower start latency)
+system_prompt_v4.txt           strict language rule (English calls no longer drift into Hindi)
+system_prompt_final.txt        the version used for the final test calls (copy of the latest)
+call_01_happy_path_english.txt transcripts, one file per test call (call_02_..., call_03_...)
 ```
+
+Audio recordings are in the Drive folder linked above.
 
 ## Call flow
 
@@ -41,7 +39,7 @@ Exits available at any point: callback, wrong person or third party, disqualific
 | 6 | Market value | Any estimate (no criterion) | none |
 | 7 | Tenure | 3 to 15 years | Outside range: explain, ask to choose within it; refusal ends the call |
 
-## Edge cases handled in the prompt
+## Situations planned for (edge cases handled in the prompt)
 
 **Rules and flow**
 - Out-of-order answers: the agent records everything volunteered and never re-asks a captured field.
@@ -131,7 +129,7 @@ Recordings and transcripts: see the Drive link at the top.
 
 ## How to reproduce
 
-1. Create a Bolna agent (cascaded engine), paste `prompts/system_prompt_final.txt` into the Canvas for both Hindi and English.
+1. Create a Bolna agent (cascaded engine), paste `system_prompt_final.txt` into the Canvas for both Hindi and English.
 2. Set the welcome message to: `Hello, main {{agent_name}} bol raha hoon {{company_name}} se. Kya main {{customer_name}} ji se baat kar raha hoon?`, with an English translation.
 3. Fill in the 11 variables for each language.
 4. Enable "Hangup using a prompt".
