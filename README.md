@@ -5,7 +5,7 @@ A system prompt for an outbound AI voice agent that calls existing Aangan Capita
 - **Platform:** Bolna (cascaded engine: Deepgram nova-3 for speech-to-text, GPT model for the LLM, ElevenLabs Turbo v2.5 for voice)
 - **Agent persona:** Arjun, male
 - **Languages:** Hindi (default) and English, with natural Hinglish switching
-- **Recordings and transcripts (Drive):** `<PASTE DRIVE LINK HERE>`
+- **Recordings and transcripts (Drive):** `https://drive.google.com/drive/folders/135VatkPMuKFCBe3Z8fJ3KZyBIC5c0Q6k?usp=sharing`
 
 ## Repository layout
 
