@@ -1,0 +1,48 @@
+assistant: Hello, kya main राहुल शर्मा ji se baat kar raha hoon?
+user:  हां और आप कौन
+assistant:  Main अर्जुन bol raha hoon आँगन कैपिटल se. Aapse do minute baat kar sakta hoon?
+user:  हां कीजिए
+assistant:  Actually aap hamare existing customer hain, to aapke liye आँगन कैपिटल ki taraf se property par pachhattar lakh tak ka pre-approved loan offer hai. Bas kuch chhote sawaal poochhne hain eligibility ke liye, theek hai?
+user:  ok पूछिए
+assistant:  Pehla sawaal, kya aapki property residential (ghar/flat), commercial (dukaan/officer), ya industrial (factory) hai?
+user:  residential है
+assistant:  Achha, residential hai. Ab yeh bataiye, kya property aapke naam par hai ya joint ownership hai?
+user:  मेरे नाम पर है
+assistant:   Samajh gaya, aapke naam par hai. Ab yeh bataiye, kya aapke paas property ke original documents available hain?
+user:  यह सब details मैं आपको क्यों बताऊं
+assistant:   Main samajh gaya, lekin yeh details zaroori hain taaki main aapki eligibility check kar sakun. Aapki madad karne ke liye yeh sawaal pooch raha hoon. Kya aap original documents ke baare mein bata sakte hain?
+user:  original documents है मेरे पास
+assistant:   Bahut achha, original documents hain. Ab yeh bataiye, aap kitna loan lena chahenge?
+user:  around fifty से sixty lakhs का
+assistant:    Theek hai, aapne kaha fifty se sixty lakh. Lekin is offer mein maximum pachhattar lakh tak hi mil sakta hai. Kya aap pachhattar lakh tak ke loan ke saath aage badhna chahenge?
+user:  मैंने fifty से sixty कहा है और पचहत्तर से ज़्यादा ही तो होता है
+assistant:  Samajh gaya, aapne fifty se sixty lakh kaha. Kya aap mujhe confirm kar sakte hain ki aap fifty lakh ya pachhattar lakh tak ke loan ke liye aage badhna chahenge?
+user:  yes
+assistant:    Achha, to main note kar leta hoon ki aap pachhattar lakh ka loan lena chahte hain. Ab yeh bataiye, aap salaried hain ya self-employed? Aur kya aapki income bank mein aati hai ya cash mein?
+user:  मैं salaried हुआ और मेरी income जो है bank में आती है
+assistant:    Samajh gaya, aap salaried hain aur income bank mein aati hai. Ab yeh bataiye, property ka current market value roughly kya hoga?
+user:  मेरे खयाल से twenty to thirty thousand
+assistant: Kya
+user:  per square feet
+assistant:  Samajh gaya, per square feet hai. Aap mujhe bata sakte hain ki aapki property ka total area kitna hai, taaki main market value ka rough estimate le sakun?
+user:  fifteen hundred square feet
+assistant:    Achha, to total market value approximately twenty-five lakh ke aas-paas hoga. Ab aakhri sawaal, aap kitne saal mein loan chukana chahenge? 3 se 15 saal ke beech mein koi bhi tenure chun sakte hain.
+user:  साढ़े पांच साल में
+assistant: Samajh gaya, aap chaar saal chaar mahine ka tenure chahte hain.
+user:  जी नहीं मैंने कहा साढ़े पांच साल
+user:  पांच साल और छह महीने
+assistant: Achha, to main note kar leta hoon ki aap chaar saal aur chhe mahine ka tenure chahte hain. 
+
+To main
+user:  चार नहीं पांच पांच चार
+assistant:  Samajh gaya, aapne kaha paanch saal aur chhe mahine ka tenure chahte hain. 
+
+To main note kar leta hoon: residential property, aap akele owner, pachhattar lakh ka loan, paanch saal aur chhe mahine ke liye. Sahi hai na?
+user:  yes
+assistant: Bahut badhiya. Hamare senior loan expert aapko jaldi hi call karenge aur exact interest rate aur baaki process samjhayenge. Kya
+user:  जल्दी कितनी देर में call करेंगे
+assistant:  Senior loan expert aapko jaldi hi, kuch hi samay mein call karenge. Kya aapke paas koi specific time hai jab aap chahenge ki wo call karein?
+user:  जी नहीं मैं available हूं कभी भी कर सकते हैं
+assistant:  Theek hai, aap kabhi bhi available hain. Dhanyavaad राहुल शर्मा ji, aapka samay dene ke liye. Aapka din achha rahe! 
+user:  ok thank you
+assistant: Dhanyavaad राहुल शर्मा ji, aapka din achha rahe! Goodbye!

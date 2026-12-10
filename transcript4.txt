@@ -1,0 +1,7 @@
+assistant: Hello, kya main राहुल शर्मा ji se baat kar raha hoon?
+user:  जी नहीं मैं उनका बेटा बात कर रहा हूं बोलिए
+assistant:  Aapka naam kya hai? Aur राहुल शर्मा ji kab available honge?
+user:  वह available होंगे आज रात में
+assistant:  Theek hai, aap mujhe unka preferred time bata sakte hain? Main unhe call karne ka time note kar lunga.
+user:  जी नहीं वह मैं आपको अभी नहीं बता सकता
+assistant: Koi baat nahi, main phir se call karne ki koshish karunga. Dhanyavaad aapka samay dene ke liye. Aapka din achha rahe!

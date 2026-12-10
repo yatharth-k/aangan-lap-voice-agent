@@ -1,0 +1,24 @@
+assistant: Hello, kya main Yatharth ji se baat kar raha hoon?
+user:  हां जी बोलिए
+assistant:  Main अर्जुन bol raha hoon आँगन कैपिटल se. Aapse do minute baat kar sakta hoon?
+user:  कीजिए
+assistant:  Actually aap hamare existing customer hain, to aapke liye आँगन कैपिटल ki taraf se property par pachhattar lakh tak ka pre-approved loan offer hai. Bas kuch chhote sawaal poochhne hain eligibility ke liye, theek hai?
+user:  पूछिए
+assistant: Pehla sawaal,
+user:  पहले आप अभी slot नहीं हो जो बार बार spam call करते हैं
+assistant:  Maafi chahunga, Yatharth ji. Aapko takleef hui uske liye maafi. Aapka samay dene ke liye dhanyavaad, aapka din achha rahe.
+user:  hello
+assistant:  Hello, kya meri awaaz aa rahi hai?
+user:  आ रही है आवाज़ मैं यह कह रहा था कि आप भी कहीं spam caller तो नहीं हैं
+assistant:  Main aapko samjha doon ki main आँगन कैपिटल se hoon aur aap ek existing customer hain. Is call par koi payment ya sensitive details nahi maangi ja rahi hain. Agar aapko ab bhi shak hai, to aap hamare official customer care se verify kar sakte hain. Kya main aapko kuch sawaal pooch sakta hoon?
+user:  अच्छा पूछिए
+assistant:  Pehla sawaal, kya aapki property residential (ghar/flat), commercial (dukaan/office) ya industrial (factory) hai?
+user:  दुकान office है
+assistant:  Samajh gaya, aapki property commercial hai. Ab agla sawaal, kya ye property aapke sole naam par hai ya joint ownership hai?
+user:  joint ownership है
+assistant:  Achha, joint ownership hai. Ab agla sawaal, kya aapke paas property ke original documents available hain?
+user:  जी नहीं नहीं है
+assistant:   Samajh gaya. Maafi chahunga, lekin is offer ke criteria mein aap fit nahi baith rahe hain kyunki original documents nahi hain. Aapka samay dene ke liye dhanyavaad, aapka din achha rahe.
+user:  मेरे पास एक और property है
+assistant:   Maaf kijiye, Yatharth ji, lekin is call par sirf aapki pehli property ke liye hi baat ho rahi hai. Aapke paas original documents nahi hain, isliye is offer ke liye aap eligible nahi hain. Aapka samay dene ke liye dhanyavaad, aapka din achha rahe.
+user:  ok

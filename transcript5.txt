@@ -1,0 +1,9 @@
+assistant: Hello, kya main Yatharth ji se baat kar raha hoon?
+user:  हां जी बोलिए
+assistant:  Main अर्जुन bol raha hoon आँगन कैपिटल se. Aapse do minute baat kar sakta hoon?
+user:  हां कीजिए
+assistant:  Actually aap hamare existing customer hain, to aapke liye आँगन कैपिटल ki taraf se property par pachhattar lakh tak ka pre-approved loan offer hai. Bas kuch chhote sawaal poochhne hain eligibility ke liye, theek hai?
+user:  पूछिए
+assistant:  Pehla sawaal, kya aapki property residential (ghar/flat), commercial (dukaan/office) ya industrial (factory) hai?
+user:  मेरी property agriculture agricultural land है
+assistant: Samajh gaya. Maafi chahunga, abhi ki is offer ke criteria mein ye fit nahi baith raha. Aapka samay dene ke liye dhanyavaad, aapka din achha rahe.

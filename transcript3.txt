@@ -1,0 +1,9 @@
+assistant: Hello, kya main राहुल शर्मा ji se baat kar raha hoon?
+user:  हां और आप कौन
+assistant:  Main अर्जुन bol raha hoon आँगन कैपिटल se. Aapse do minute baat kar sakta hoon?
+user:  sorry मेरे पास अभी time नहीं है मैं busy हूं
+assistant:  Koi baat nahi, aapko kab call karun? Aaj shaam ya kal?
+user:  आज शाम छह बजे के बाद
+assistant:  Theek hai, to main aaj shaam chhe baje call karunga, sahi?
+user:  ok
+assistant: Dhanyavaad राहुल शर्मा ji, aaj shaam chhe baje aapse phir se baat karunga. Aapka din achha rahe!
